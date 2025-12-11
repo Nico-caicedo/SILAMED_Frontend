@@ -192,7 +192,7 @@ export default {
       dialog: false,
       dialogReplace: false,
       position: "bottom",
-      imageSrcs: [],
+      imageSrcs: [], 
       model: null,
       todasFechas: 0,
       listaProgramaciones: [],

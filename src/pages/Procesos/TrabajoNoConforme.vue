@@ -11,7 +11,7 @@
 
         <div>
           <p style="color: black; font-size: 20px; margin-top: 10px">
-            CONTROL DE TRABAJO NO CONFORME
+            CONTROL DE TRABAJO NO CONFORMEs
           </p>
           <div class="row justify-around q-gutter-md">
             <div>
@@ -118,22 +118,22 @@
       </div>
 
       <div class="row justify-end" style="margin-right: 15px">
-        <q-btn label="Crear TNC" color="positive" icon="add_circle" @click="CreateTNC" />
+        <q-btn label="Crear TNC" outline class="bg-green-1"  color="green" icon="add_circle" @click="CreateTNC" />
       </div>
 
       <q-table class="col-xs-12 col-sm-12 col-md-12 my-sticky-header-table" title="" style="margin: 15px" separator="cell"
         no-data-label="No hay registros" show-bottom flat bordered :data="ListTNC" :columns="columnsTNC"
         :rows-per-page-options="[10]">
         <!-- :visible-columns="vcCertificado" -->
-        <template v-slot:top="props">
-          <!-- <q-btn color="primary" icon-right="archive"  label="" no-caps @click="exportTable(ListTNC, columnsTNC)" /> -->
+        <!-- <template v-slot:top="props">
+         
           <q-space />
           <q-btn flat round dense :icon="props.inFullscreen ? 'fullscreen_exit' : 'fullscreen'"
             @click="props.toggleFullscreen" class="q-ml-md" />
           <q-space />
           <q-select v-model="vcTNC" multiple outlined dense options-dense :display-value="$q.lang.table.columns"
             emit-value map-options :options="columnsTNC" option-value="name" options-cover style="min-width: 150px" />
-        </template>
+        </template> -->
 
         <template v-slot:body-cell-Descripcion="props" flat class="">
           <q-td key="Descripcion" :props="props" class="cursor-pointer"
